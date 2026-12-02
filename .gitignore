@@ -1,0 +1,39 @@
+# 가상환경
+venv/
+.venv/
+env/
+
+# Python 캐시 / 바이트코드
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 환경 변수 / 비밀 값
+.env
+.env.*
+!.env.example
+
+# 테스트 / 도구 캐시
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# 빌드 / 패키징
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
